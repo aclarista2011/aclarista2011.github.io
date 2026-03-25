@@ -1,6 +1,9 @@
+html{
+    scroll-behavior: smooth;
+}
 body{
     margin:0;
-    font-family: Arial, sans-serif;
+    font-family:'Times New Roman', Times, serif;
     font-size: 22px;
 
 }
@@ -29,6 +32,11 @@ nav{
 }
 nav a:hover{
     color:#40513B;
+    border-radius: 20px 0px 20px 0px;
+    box-shadow: 5px 5px 5px -2px;
+    padding: 7px 20px;
+    transition: 0.3s;
+    background-color:#BFA28C;
 }
 section.home{
     background-image:url("image.png");
@@ -56,6 +64,57 @@ section.profile{
 .namaBiotek{
     font-size: 50px;
 }
-.imgProfile{
-    height: 200px;
+section.profile{
+    height: 800px;
+    padding-top: 50px;
+}
+.cardProfile{
+    background-color:#A98B76;
+    padding: 15px;
+    width: 300px;
+    margin:auto;
+    text-align: center;
+    color: whitesmoke;
+}
+.cardProfile img{
+    width: 80%;
+}
+.medsos{
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    height: 40px;
+    padding-top: 5px;
+}
+.medsos a{
+    text-decoration: none;
+    padding: 10px 10px;
+    font-size: 24px;
+}
+section.howto{
+    width: 80%;
+}
+section.profile{
+    background-image:url("background.png");
+    width: 100%;
+    background-repeat: no-repeat;
+    height:600px;
+}
+.deskproject img{
+    width:40%;
+}
+.deskproject{
+    width:90%;
+    margin: 70px;
+    background-color:#4B2E2B;
+    border-radius: 50px;
+    color:azure;
+    padding: 10px;
+}
+.penjelasan img{
+    width: 125%;
+}
+.medsos a{
+    color:black;
 }
